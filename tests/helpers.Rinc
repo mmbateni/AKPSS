@@ -1,0 +1,11 @@
+# Prefer checkout sources when run from the repository or its tests directory.
+# R CMD check runs from a separate directory against its installed namespace.
+root <- if (dir.exists("R")) "." else ".."
+if (file.exists(file.path(root, "R", "wtest.R"))) {
+  env <- new.env()
+  for (f in list.files(file.path(root, "R"), pattern = "[.]R$", full.names = TRUE))
+    sys.source(f, env)
+} else {
+  env <- asNamespace("AKPSS")
+}
+ref_dir <- if (dir.exists("tests/reference")) "tests/reference" else "reference"
