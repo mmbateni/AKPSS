@@ -1,0 +1,4 @@
+export(autocov, bartlett_kernel, qs_kernel, mb, mqs, nb, nqs, lagsel)
+export(wtest, wtest_critical_values, choitest, lbmtest)
+export(choitest_pvalue, choitest_critical_values)
+importFrom(stats, acf, arima, lm.fit, setNames, toeplitz)

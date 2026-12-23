@@ -1,0 +1,10 @@
+Package: AKPSS
+Title: Cumulative Sum Tests for Stationarity
+Version: 0.1.1
+Authors@R: person("Your", "Name", email = "you@example.com", role = c("aut", "cre"))
+Description: R translation of MATLAB code for the generalized KPSS test of
+    Hobijn, Franses and Ooms, the Choi (1994) tests and the Leybourne and
+    McCabe (1994) test, with kernel and bandwidth selection tools.
+License: file LICENSE
+Encoding: UTF-8
+Imports: stats
